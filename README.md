@@ -59,7 +59,6 @@ baggy-ecommerce/
 │   └── multer-config.js
 │
 ├── controllers/
-│   ├── .gitkeep
 │   └── authController.js
 │
 ├── middleware/
@@ -76,19 +75,16 @@ baggy-ecommerce/
 │   └── js/
 │
 ├── routes/
-│   ├── .gitkeep
 │   ├── index.js
 │   ├── ownerRoute.js
 │   ├── productRoute.js
 │   └── userRoute.js
 │
 ├── utils/
-│   ├── .gitkeep
 │   └── generateToken.js
 │
 ├── views/
 │   ├── partials/
-│   ├── .gitkeep
 │   ├── admin.ejs
 │   ├── cart.ejs
 │   ├── createproducts.ejs
